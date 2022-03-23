@@ -1,6 +1,3 @@
-AudioConf - tests utilisateurs
-=====
-
 **Test du 22 mars sur la fonctionnalité "Dashboard / Muter un participant" (D.B, B.S, B.M)**
 - l'information textuelle "oui"/"non" pour "est en train de parler" et "est en sourdine" n'est pas immédiatement interprétable
 - au clic sur "mettre en sourdine", on n'a pas de retour visuel indiquant que l'appel API est parti, on est tenté de recliquer
